@@ -2,12 +2,12 @@
 
 ## Le binôme
 
-| | Nom et prénom | Numéro d'étudiant | Identifiant GitHub ou GitLab |
-|---|---|---|---|
-| Étudiant A | | ETU | |
-| Étudiant B | | ETU | |
+|            | Nom et prénom                       | Numéro d'étudiant | Identifiant GitHub ou GitLab |
+| ---------- | ----------------------------------- | ----------------- | ---------------------------- |
+| Étudiant A | RABETSIMIALONA Anjaraniaina         | ETU004740         | GitHub:anjararabetsi-alt     |
+| Étudiant B | RAKOTONDRAFARA Fanirisoa Fandresena | ETU004660         | GitHub:amixeng               |
 
-Adresse du dépôt public : 
+Adresse du dépôt public : https://github.com/amixeng/cantine-s3--RAKOTONDRAFARA---RABETSIMIALONA-
 
 ---
 
@@ -82,7 +82,7 @@ Cherchez une méthode avec `intdiv` ou avec `%` (le reste de la division), puis 
 
 (Écrivez ici les choix du binôme : où se trouve chaque règle, pourquoi, les difficultés.)
 
----
+ ---On ne sait pas du tout travailler ensemble
 
 ## Réponses aux questions de réflexion
 
